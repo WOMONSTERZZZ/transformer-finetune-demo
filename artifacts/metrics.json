@@ -1,0 +1,10 @@
+{
+  "seed": 7,
+  "device": "cpu",
+  "samples": 80,
+  "train_samples": 64,
+  "test_samples": 16,
+  "mlm_pretrain_steps": 100,
+  "finetune_epochs": 60,
+  "test_accuracy": 1.0
+}
